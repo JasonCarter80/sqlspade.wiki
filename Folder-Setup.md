@@ -6,7 +6,7 @@
 * [PostScripts](#postscripts)
 * [Templates](#templates)
 * [SQL Folders](#sql-folders)
-** [Service Packs](#service-packs)
+    * [Service Packs](#service-packs)
 
 *Optional*
 * [Examples](#exmaples)
