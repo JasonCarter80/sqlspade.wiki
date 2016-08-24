@@ -5,7 +5,7 @@
 * [PreScripts](#prescripts)
 * [PostScripts](#postscripts)
 * [Templates](#templates)
-* [SQL Folders](#sqlfolders)
+* [SQL Folders](#sql folders)
 
 *Optional*
 * [Examples](#exmaples)
