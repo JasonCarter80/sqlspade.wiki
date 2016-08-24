@@ -5,7 +5,8 @@
 * [PreScripts](#prescripts)
 * [PostScripts](#postscripts)
 * [Templates](#templates)
-* [SQL Folders](#sql)
+* [SQL Folders](#sql-folders)
+** [Service Packs](#service-packs)
 
 *Optional*
 * [Examples](#exmaples)
@@ -56,7 +57,7 @@ If the BinaryPath option is missing, it will revert to classic behavior by looki
 ** SQL2008
 ** SQL2008R2
 
-## Version / Edition / Service Pack Folders
+## Service Packs
 
 Path to Binaries:
 * Binary Path Defined:  _DataCenter.BinaryPath\Edition.FolderName_
