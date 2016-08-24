@@ -2,31 +2,31 @@
 
 *Required*
 * [Common](#Common)
-* [PreScripts]
-* [PostScripts]
-* [Templates]
-* [SQL] Folders
+* [PreScripts](#prescripts)
+* [PostScripts](#postscripts)
+* [Templates](#templates)
+* [SQL Folders](#sqlfolders)
 
 *Optional*
-* [#Examples]
-* [#Tools]
+* [Examples](#exmaples)
+* [Tools](#tools)
 
 
 # Common
 The common folder contains all the Powrshell Commandlets used to execute the Install.
 
-# PreScripts{anchor:PreScripts}
+# PreScripts
 The PreScript folder holds PowerShell file meant to Configure or Check your System prior to install.  There are many examples in this repository of various operations that you may wish to employ.  
 
-# PostScripts{anchor:PostScripts}
+# PostScripts
 The PostScript folder holds PowerShell  or SQL files that are used to configure your SQL instance AFTER a successful install.  All files will be executed in the context of the installers credentials.
 
-# Templates{anchor:Templates}
+# Templates
 This folder holds Base Configurations for each version of SQL.  As each version of SQL has varying items, we can address those items by simply modifying the template for that version. 
 
 Command Line Configuration options for SQL can be found here:  <https://msdn.microsoft.com/en-us/library/ms144259.aspx>
 
-# SQL Folders{anchor:SQL}
+# SQL Folders
 In the original methodology, you would create a folder for each version of SQL directly in the SPADE folder, thus you might see:
 * SPADE
 ** Common
