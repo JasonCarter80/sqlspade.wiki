@@ -1,5 +1,5 @@
 
-Once you open [Start-Sql.ps1|https://github.com/JasonCarter80/sqlspade/blob/master/Start-SqlSpade.ps1] in PowerShell ISE. There are a myriad of options you *can* configure, but only a few you *must*
+Once you open [[Start-Sql.ps1|https://github.com/JasonCarter80/sqlspade/blob/master/Start-SqlSpade.ps1]] in PowerShell ISE. There are a myriad of options you *can* configure, but only a few you *must*
 
 The $ht object is a hashtable, it is a simply key/value pair collection that is pass directly into the Install Process.  
 
