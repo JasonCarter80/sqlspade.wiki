@@ -40,16 +40,20 @@ While your regular install options should be setup in the Version specific Confi
 #### Debug 
 Debug can be initiated in one of two ways:
 Add the Parameter:
+    
     $ht.Add("Debug", 'True')
-
+    
 Or simply pass the -Debug parameter directly to the Run-Install Command
+    
     Run-Install -Parameters $ht -TemplateOverrides $overrides -Verbose -Full -Debug
-
+    
 #### Simulation
 Just as debug, a simulated/whatif execution can be initiated in one of two ways:
 Add the Parameter:
+    
     $ht.Add("Simulation", 'True')
-
+    
 Or simply pass the -WhatIf parameter directly to the Run-Install Command
+    
     Run-Install -Parameters $ht -TemplateOverrides $overrides -Verbose -Full -WhatIf
-
+    
