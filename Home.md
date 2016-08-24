@@ -1,6 +1,6 @@
 # Quick Start
 
-* Download the latest [url:SQL Spade|https://sqlspade.codeplex.com/SourceControl/latest]
+* Download the latest [[SQL Spade|https://sqlspade.codeplex.com/SourceControl/latest]]
 * Review [Folder Setup] to ensure your SQL Source files are arranged properly
 * Review [Config File Setup] to ensure your settings apply to your environment.
 * Open [url:Start-Sql.ps1|https://sqlspade.codeplex.com/SourceControl/latest#Start-SqlSpade.ps1] in PowerShell ISE as *Administrator* 
