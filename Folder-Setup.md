@@ -1,7 +1,7 @@
 # Folder Configuration
 
 *Required*
-* [Common]
+* [[Common]]
 * [PreScripts]
 * [PostScripts]
 * [Templates]
@@ -12,7 +12,7 @@
 * [#Tools]
 
 
-# Common {anchor:Common}
+# [Common](#Common)
 The common folder contains all the Powrshell Commandlets used to execute the Install.
 
 # PreScripts{anchor:PreScripts}
