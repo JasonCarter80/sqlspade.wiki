@@ -3,7 +3,7 @@ Once you open [[Start-Sql.ps1|https://github.com/JasonCarter80/sqlspade/blob/mas
 
 The $ht object is a hashtable, it is a simply key/value pair collection that is pass directly into the Install Process.  
 
-The values for DataCenter, SqlVersion and SqlEdition will be validated against what you have setup in the respective sections of the [Config File Setup], thus ensure those are valid against your Config.
+The values for DataCenter, SqlVersion and SqlEdition will be validated against what you have setup in the respective sections of the [[Config File Setup]], thus ensure those are valid against your Config.
 
     #Required Parameters
     $ht.Add("DataCenter", 'Data Center 1')
