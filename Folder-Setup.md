@@ -1,11 +1,11 @@
 # Folder Configuration
 
 *Required*
-* [#Common]
-* [#PreScripts]
-* [#PostScripts]
-* [#Templates]
-* [#SQL] Folders
+* [Common]
+* [PreScripts]
+* [PostScripts]
+* [Templates]
+* [SQL] Folders
 
 *Optional*
 * [#Examples]
