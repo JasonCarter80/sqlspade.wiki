@@ -40,12 +40,11 @@ In the original methodology, you would create a folder for each version of SQL d
 With that addition of the 'BinaryPath'  attribute of the DataCenter node, we can now separate SQL from SPADE. These locations can even be on completely different servers.  You could hold SPADE on a central server, while allowing the Binaries to be location dependent.
 
 If the BinaryPath option is missing, it will revert to classic behavior by looking in the FilePath location.  In the below example, Data Center 1 will use the classic example, while the 'Local' DataCenter will use a separate location for each item:
-`
- <DataCenters>
-    <DataCenter Name="Data Center 1" Location="Location 1" FilePath="\\alfkidc-2\DataCenter1\AutoInstall\" />
-    <DataCenter Name="Local" Location="Local" FilePath="C:\Code\sqlspade\" BinaryPath="C:\Code\MSSQL\" />
-  </DataCenters>
-`
+
+    <DataCenters>
+        <DataCenter Name="Data Center 1" Location="Location 1" FilePath="\\alfkidc-2\DataCenter1\AutoInstall\" />
+        <DataCenter Name="Local" Location="Local" FilePath="C:\Code\sqlspade\" BinaryPath="C:\Code\MSSQL\" />
+    </DataCenters>
 
 * SPADE
     * Common
@@ -63,9 +62,9 @@ Path to Binaries:
 * Binary Path Defined:  _DataCenter.BinaryPath\Edition.FolderName_
 * Binary Path UnDefined:  _DataCenter.FilePath\Edition.FolderName_
 * Service Pack handling - in the works.
-`
-<Editions>
-    <Edition Name="Standard" Key="REPLACE_ME" FolderName="SQL2008\Standard" />
-    <Edition Name="Enterprise" Key="REPLACE_ME" FolderName="SQL2008\Enterprise" />
-</Editions>
+
+    <Editions>
+        <Edition Name="Standard" Key="REPLACE_ME" FolderName="SQL2008\Standard" />
+        <Edition Name="Enterprise" Key="REPLACE_ME" FolderName="SQL2008\Enterprise" />
+    </Editions>
 `
