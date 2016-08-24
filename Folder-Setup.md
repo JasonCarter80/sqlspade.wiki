@@ -1,7 +1,7 @@
 # Folder Configuration
 
 *Required*
-* [[Common]]
+* [[#Common]]
 * [PreScripts]
 * [PostScripts]
 * [Templates]
