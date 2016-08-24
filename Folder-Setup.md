@@ -1,5 +1,3 @@
-# Folder Configuration
-
 *Required*
 * [Common](#Common)
 * [PreScripts](#prescripts)
