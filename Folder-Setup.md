@@ -30,12 +30,12 @@ Command Line Configuration options for SQL can be found here:  <https://msdn.mic
 # SQL Folders
 In the original methodology, you would create a folder for each version of SQL directly in the SPADE folder, thus you might see:
 * SPADE
-** Common
-** PreScript
-** PostScript
-** SQL2005
-** SQL2008
-** SQL2008R2
+    * Common
+    * PreScript
+    * PostScript
+    * SQL2005
+    * SQL2008
+    * SQL2008R2
 
 With that addition of the 'BinaryPath'  attribute of the DataCenter node, we can now separate SQL from SPADE. These locations can even be on completely different servers.  You could hold SPADE on a central server, while allowing the Binaries to be location dependent.
 
@@ -48,14 +48,14 @@ If the BinaryPath option is missing, it will revert to classic behavior by looki
 `
 
 * SPADE
-** Common
-** PreScript
-** PostScript
+    * Common
+    * PreScript
+    * PostScript
 
 * SQL
-** SQL2005
-** SQL2008
-** SQL2008R2
+    * SQL2005
+    * SQL2008
+    * SQL2008R2
 
 ## Service Packs
 
