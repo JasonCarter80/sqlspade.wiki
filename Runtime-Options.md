@@ -13,14 +13,14 @@ The values for DataCenter, SqlVersion and SqlEdition will be validated against w
 ## Service Accounts
 Service Accounts and respective passwords can be set, otherwise will default, As defined by Microsoft [url:https://msdn.microsoft.com/en-us/library/ms143504.aspx] ^^Other account types to Come^^
 
-    $ht.Add("sqlServiceAccount", 'SQLFTW\SQLService')
-    $ht.Add("sqlServicePassword", 'SQL4tw!')
-    $ht.Add("isServiceAccount", 'SQLFTW\SQLService')
-    $ht.Add("isServicePassword", 'SQL4tw!')
-    $ht.Add("agtServiceAccount", 'SQLFTW\SQLService')
-    $ht.Add("agtServicePassword", 'SQL4tw!')
-    $ht.Add("ftServiceAccount", 'SQLFTW\SQLService')
-    $ht.Add("ftServicePassword", 'SQL4tw!')
+    $overrides.Add("sqlServiceAccount", 'SQLFTW\SQLService')
+    $overrides.Add("sqlServicePassword", 'SQL4tw!')
+    $overrides.Add("isServiceAccount", 'SQLFTW\SQLService')
+    $overrides.Add("isServicePassword", 'SQL4tw!')
+    $overrides.Add("agtServiceAccount", 'SQLFTW\SQLService')
+    $overrides.Add("agtServicePassword", 'SQL4tw!')
+    $overrides.Add("ftServiceAccount", 'SQLFTW\SQLService')
+    $overrides.Add("ftServicePassword", 'SQL4tw!')
 
 Other optional, regularly used parameters:
 * SysAdminPassword - If not provided, one will be automatically provided and saved to Details.txt in the Log Directory    
